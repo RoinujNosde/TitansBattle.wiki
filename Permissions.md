@@ -1,25 +1,22 @@
 # Permissions
 
-```yml
-permissions:
-  titansbattle.admin:
-    description: "Gives access to administrator commands"
-    default: op
-    children:
-      titansbattle.player: true
-      titansbattle.reload: true
-      titansbattle.cancel: true
-      titansbattle.start: true
-      titansbattle.setdestination: true
-      titansbattle.setinventory: true
-  titansbattle.player:
-    description: "Gives access to player commands"
-    default: false
-    children:
-      titansbattle.join: true
-      titansbattle.exit: true
-      titansbattle.watchroom: true
-      titansbattle.help: true
-      titansbattle.winners: true
-      titansbattle.ranking: true
-```
+### Admin permissions:
+- titansbattle.admin: gives access to all admin commands
+- titansbattle.reload
+- titansbattle.cancel
+- titansbattle.start
+- titansbattle.setdestination
+- titansbattle.setinventory
+
+### Player permissions:
+- titansbattle.player: gives access to all player commands
+- titansbattle.join
+- titansbattle.exit
+- titansbattle.watchroom
+- titansbattle.help
+- titansbattle.winners
+- titansbattle.ranking
+
+\
+\
+An up-to-date list can always be found [here](https://github.com/RoinujNosde/TitansBattle/blob/master/src/main/resources/plugin.yml#L10).
