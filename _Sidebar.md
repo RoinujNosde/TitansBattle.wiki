@@ -1,7 +1,7 @@
 ### English
 * [Commands](https://github.com/RoinujNosde/TitansBattle/wiki/Commands)
 * [Permissions](https://github.com/RoinujNosde/TitansBattle/wiki/Permissions)
-##### Getting started
+#### Getting started
 * [Configuring the plugin](https://github.com/RoinujNosde/TitansBattle/wiki/Configuring-the-plugin)
 * [Creating and editing a game](https://github.com/RoinujNosde/TitansBattle/wiki/Creating-and-editing-a-game)
 
