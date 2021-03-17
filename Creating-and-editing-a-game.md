@@ -69,7 +69,7 @@ message.winner.join: false
 message.winner.quit: false
 ```
 #### Prefixes
-You can set custom prefixes for Killers and Winners of games.\
+You can set custom prefixes for Killers and Winners of games.
 ```yml
 prefix.killer: '&c[Killer] '
 prefix.winner: '&a[Winner] '
