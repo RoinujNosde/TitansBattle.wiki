@@ -70,7 +70,6 @@ message.winner.quit: false
 ```
 #### Prefixes
 You can set custom prefixes for Killers and Winners of games.\
-`killer_priority` is used to 
 ```yml
 prefix.killer: '&c[Killer] '
 prefix.winner: '&a[Winner] '
