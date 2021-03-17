@@ -22,7 +22,7 @@ delete_groups: false
 ```
 #### Destinations
 You need to set all destinations for the game to start.\
-Use the command `/tb setdestination` to do that.\
+Use the command `/tb setdestination` to do that.
 ```yml
 destination.arena: #where the battle happens
 destination.exit: #where they are teleported to when they leave
