@@ -1,17 +1,28 @@
 # Commands
-```yml
-Game modes: GROUPS_FUN | GROUPS_REAL | FREEFORALL_FUN | FREEFORALL_REAL
-/tb help [PAGE] - shows this help
-/tb join - joins the game
-/tb watch - teleports to the watcher's room
-/tb exit - leaves the lobby/arena
-/tb ranking <GAME MODE> <PLAYERS | GROUPS> [KILLS | DEATH | DEFEATS] - shows a ranking with the best (or the worst) players/groups
-/tb winners <GAME MODE> [dd/MM/yyyy] - shows the latest winners or for the date informed
-/tb start <GAME MODE> - starts the game
-/tb cancel - cancels the game
-/tb reload - reloads the config and language
-/tb setdestination <EXIT | ARENA | LOBBY | WATCHROOM> <GAME MODE> - sets your current location to a game destination
-/tb setdestination <GENERALEXIT> - sets your current location to the general exit
-/tb setinventory kit <GROUPS_FUN | FREEFORALL_FUN> - sets your inventory as the game kit
-/tb setinventory prize <LEADERS | MEMBERS> <GAME MODE> - sets your inventory as the game prize
-```
+
+### Admin commands:
+* `/tb create <name>` - creates a game with the specified name
+* `/tb start <game>` - starts this game
+* `/tb cancel` - cancels the current game
+* `/tb setdestination general_exit` - sets the general exit
+* `/tb setdestination <game> <destination>` - sets a destination point
+* `/tb setkit <game>` - sets your inventory as the kit
+* `/tb setprize <game> <prize> <receiver>` - sets your inventory as the prize
+* `/tb reload` - reloads the plugin configuration and the game files
+* `/tb edit prize <game> <prize> <field> <value>` - edits the field of a prize
+* `/tb edit game <game> <field> <value>` - edits the field of a game
+
+
+
+### Player commands:
+* `/tb join` - joins the current game
+* `/tb exit/leave` - leaves the game
+* `/tb watch` - watches the current game
+* `/tb help` - shows the command list
+* `/tb ranking groups/players <game>` - shows the ranking for the game
+* `/tb winners <game> [date]` - shows the game winners for the date
+\
+\
+\
+All commands are editable via config.\
+The main command /titansbattle also has the alias /tb.
