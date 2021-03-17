@@ -1,5 +1,3 @@
-# Configuring the plugin
-
 ### Database
 If you don't have a MySQL database, it's OK. Just leave the option `use-mysql` as false and move on.\
 Now, if you do have one, enable that option and write your credentials.
