@@ -109,7 +109,7 @@ scheduler:
       minute: 30 #the minute (0 - 59)
 ```
 ### Data
-Don't not edit this! This is used for temporarily storing players that disconnected in a game with kit or to teleport them to the general exit.
+Do not edit this! This is used for temporarily storing players that disconnected in a game with kit or to teleport them to the general exit.
 ```yml
 data:
     respawn: []
