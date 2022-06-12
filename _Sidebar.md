@@ -4,6 +4,7 @@
 #### Getting started
 * [Configuring the plugin](https://github.com/RoinujNosde/TitansBattle/wiki/Configuring-the-plugin)
 * [Creating and editing a game](https://github.com/RoinujNosde/TitansBattle/wiki/Creating-and-editing-a-game)
+* [Overriding messages per game](https://github.com/RoinujNosde/TitansBattle/wiki/Overriding-messages-per-game)
 
 ### Русский
 * [Команды](https://github.com/RoinujNosde/TitansBattle/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B)
