@@ -7,3 +7,4 @@ Welcome to the TitansBattle wiki!
 
 #### Developers
 * [Adding support for your teams/clans/factions plugin]()
+* [Creating your own game]()
