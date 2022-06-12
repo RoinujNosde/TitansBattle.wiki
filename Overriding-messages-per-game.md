@@ -1,7 +1,7 @@
 With an unlimited amount of game files, the default messages can't fit them all.\
 That's why you are able to override them per game.
 
-**Some examples:**\
+**Some examples:**
 ```yml
 game:
   ==: game
