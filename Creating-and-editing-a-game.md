@@ -34,7 +34,9 @@ TitansBattle has 2 game modes.\
 **Free for all**: groups or players fight each other all at once and the last alive wins.\
 **Elimination Tournament**: groups or players fight each other in duels until only a participant remains (group or player). It also has a fight for the third place (for participants that lost in the semifinals).
 ```yml
-elimination_tournament: false #set this to true for EliminationTournament, false for FreeForAll
+type: FreeForAllGame
+#or
+type: EliminationTournamentGame
 ```
 #### Group mode
 This control if the game is group based or not.\
